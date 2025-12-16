@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Selene</title>
+    <link rel="stylesheet" href="styles.css.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Feliz vida a mi vida</h1>
+
+        <!-- Caja de regalo -->
+        <div class="gift" onclick="openGift()">
+            <img src="caja.jpeg" class="gift-box" alt="Caja de regalo" width="300">
+        </div>
+
+        <!-- Contenido que aparece después de abrir el regalo -->
+        <div id="cards" class="hidden">
+
+            <div class="card" onclick="toggleText('love')">
+                💕 Razones por las que te amo
+            </div>
+            <p id="love" class="text hidden">
+                • Tu forma de bromear conmigo <br>
+                • Hacerme sentir seguro cada que estamos juntos<br>
+                • Por ser quien siempre esta para mi en todo momento <br>
+                • Tus abrazos y besos tan sinceros
+
+            </p>
+
+            <div class="card" onclick="toggleText('wishes')">
+                 Lo que deseo para ti este año
+            </div>
+            <p id="wishes" class="text hidden">
+                • Que encuentres eso que te apasione <br>
+                • Que tengamos un gran año juntos lleno de momentos hermosos <br>
+                • Que tengas un año lleno de amor y felicidad 
+            </p>
+
+            <div class="card" onclick="toggleText('moments')">
+                📸 Momentos que nunca olvido
+            </div>
+            <div id="moments" class="photos hidden">
+                <img src="foto1.jpg.jpeg" alt="Momento 1">
+                <img src="foto2.jpg.jpeg" alt="Momento 2">
+                <img src="foto3.jpg.jpeg" alt="Momento 3">
+            </div>
+
+        </div>
+
+    </div>
+
+<script>
+    function openGift() {
+        document.querySelector(".gift").classList.add("open");
+        setTimeout(() => {
+            document.getElementById("cards").classList.remove("hidden");
+        }, 800);
+    }
+
+    function toggleText(id) {
+        document.getElementById(id).classList.toggle("hidden");
+    }
+</script>
+
+</body>
+</html>
